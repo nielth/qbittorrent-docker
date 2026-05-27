@@ -1,4 +1,4 @@
-FROM lscr.io/linuxserver/qbittorrent:5.1.4
+FROM lscr.io/linuxserver/qbittorrent:latest
 
 COPY ./decompress_completed.sh /decompress_completed.sh
 
